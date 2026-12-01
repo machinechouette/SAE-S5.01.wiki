@@ -1,5 +1,3 @@
-### Page « API et messages » – contenu de départ
-
 | Méthode | Route | Rôle |
 |---|---|---|
 | POST | `/api/game/start` | Lancer une partie |
