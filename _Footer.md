@@ -38,7 +38,7 @@ Le jeu tourne sur un vrai cyberdeck : un **Raspberry Pi 3** dans un boîtier fai
 | Apollinaire DUMEZ | Base de données | Gestion de projet |
 | Tiago PEREIRA DE BARROS | Frontend, tests / qualité | IoT, documentation |
 
-Enseignants référents : Jérôme Fessy, Laurent Guitignano.
+Enseignants référents : Laurent Guitignano.
 
 ## Pages du Wiki
 
